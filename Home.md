@@ -1,18 +1,26 @@
-Welcome to the Capstone wiki!
+Welcome to the Capstone wiki! :memo: 
 
-## ZEBRA
+## ZEBRA Project
  바코드 스캔을 통한 리뷰 작성/조회 서비스   
 
- 
+### 개요
+통신 기술의 발달로 많은 정보들을 쉽게 접하여 상호작용하는 시대가 되었다.   
+이는 소비시장에도 영향을 주어 소비자는 상품에 대한 실질적인 정보를 알고 싶어하고   
+기업은 소비자의 심리를 정확하게 파악해 상품의 품질을 향상 시킬 필요가 생겼다.    
+ZEBRA는 소비자와 기업을 연결시켜주는 다리 역할을 하는 서비스이다.      
+
+
 ###  목적
- - 소비자의 권리 향상   
- - 허위 광고 감소   
+ - 소비자의 권리 향상 및 합리적인 선택 가능   
+ - 허위 광고 감소    
  - 상품의 리뷰 간편하게 검색
 
-### 사용자
+
+### 주 사용자
  - Web : 기업/일반 사용자가 사용   
  - App : 일반 사용자가 사용 
  
-
-
- 
+### 사용 기술/언어/도구
+ - OpenSource : Zxing, Async
+ - Java, jsp, HTML, XML, CSS
+ - eclipse, Android Studio  
